@@ -12,8 +12,8 @@ I build automated CI/CD pipelines, containerized applications, and resilient Kub
   * Containerized a full-stack application with Docker and orchestrated workloads on Kubernetes using Deployments, StatefulSets, Headless Services, PersistentVolumeClaims (PVCs), Gateway API (`Gateway`/`HTTPRoute`), Horizontal Pod Autoscaler (HPA), and Liveness/Readiness probes.
   * Built a multi-stage GitHub Actions CI pipeline integrating code linting (Flake8), security analysis (Bandit), container vulnerability scanning (Trivy), and automated Docker Hub image publishing.
 * **[Agentic AI for DevOps](https://github.com/Vrushali-1971/90DaysOfDevOps/tree/master/2026/day-89/day-89-kubehealer-aiops.md)**
-  * Built a production-grade Kubernetes self-healing agent powered by **Gemini** and **Temporal** that detects broken pods, diagnoses root causes, and applies human-approved fixes with durable crash recovery.
-  * Validated across failure scenarios (image pull typos, OOM crashes, missing ConfigMaps)—auto-remediating safe issues, escalating high-risk ones, and resuming workflows mid-diagnosis after hard restarts.
+  * Deployed and extended an open-source Kubernetes self-healing agent (`KubeHealer`) powered by **Temporal**, migrating its LLM backend from Claude to **Google Gemini** for automated root-cause diagnosis and human-approved remediation.
+  * Validated reliability across injected cluster failures (image pull typos, OOM crashes, missing ConfigMaps)—verifying auto-remediation, risk escalation, and durable Temporal workflow recovery after hard agent restarts.
 * **[90DaysOfDevOps](https://github.com/Vrushali-1971/90DaysOfDevOps/tree/master/2026)**
   * Comprehensive hands-on labs and documentation covering Linux, Shell Scripting, Networking, Docker, Kubernetes, Helm, Amazon EKS, GitHub Actions, Terraform, Ansible, ArgoCD & GitOps, Observability (Prometheus, Grafana, Loki, OpenTelemetry), and Agentic AI for DevOps.
 * **[github-actions-practice](https://github.com/Vrushali-1971/github-actions-practice)**
